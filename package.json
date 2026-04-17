@@ -5,13 +5,13 @@
   "main": "src/app.js",
   "type": "module",
   "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AmauryAcosta/docker-node-demo.git",
-    "start": "node src/app.js",
-    "dev": "node --watch src/app.js"
+    "url": "git+https://github.com/AmauryAcosta/docker-node-demo.git"
   },
   "keywords": [],
   "author": "",
